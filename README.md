@@ -1,8 +1,19 @@
 
+# Augmented Reality Kinematic Analyzer
 
-https://github.com/user-attachments/assets/8fb9e06d-a3db-4acd-a7b4-b7dff75c05e6
+A mobile AR and IoT-integrated physics analysis tool that tracks dual-projectile motion in real time and incorporates live environmental wind data.
 
+> **Note:** Source code is kept private due to university thesis guidelines. This repository showcases system architecture, features, and demo media.
 
+## System Demo
+https://github.com/user-attachments/assets/b03c1877-9126-4752-834e-c42eb6cbbeee
 
-# AR-Kinematic-Analyzer
-An AR Kinematic Analyzer tracking 2 projectiles in real time with wind telemetry for physics education
+## How It Works
+1. **Computer Vision Tracking:** Uses OpenCV (HSV color-space filtering) inside Unity AR Foundation to detect and track two projectiles simultaneously.
+2. **IoT Wind Telemetry:** Streams real-time wind speed data from an ESP32 anemometer via Bluetooth Low Energy (BLE).
+3. **Physics Simulation:** Computes predicted trajectories using 4th-Order Runge-Kutta (RK4) numerical integration.
+
+## Systems Involved
+- **Engine & AR:** Unity, Unity AR Foundation, C#
+- **Computer Vision:** OpenCV
+- **Hardware / IoT:** ESP32, Anemometer Sensor, Bluetooth Low Energy (BLE)
